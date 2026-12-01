@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Build output
+.next/
+out/
+dist/
+
+# Environment variables (chứa API key, mật khẩu)
+.env
+.env*.local
+
+# OS & Editor
+.DS_Store
+.vscode/
